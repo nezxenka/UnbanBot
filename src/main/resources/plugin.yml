@@ -1,0 +1,5 @@
+name: UnbanBot
+version: '1.0'
+main: org.nezxenka.unbanbot.UnbanBot
+authors: [nezxenka, "Dimasik201O (aka sh4dowgirl)"]
+api-version: '1.16'
